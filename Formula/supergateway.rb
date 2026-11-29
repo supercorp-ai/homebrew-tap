@@ -2,33 +2,33 @@
 class Supergateway < Formula
   desc "Run MCP stdio servers over SSE, WebSockets or Streamable HTTP, and back"
   homepage "https://github.com/supercorp-ai/supergateway"
-  version "4.3.0"
+  version "4.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.0/supergateway-darwin-arm64.tar.gz"
-      sha256 "bfb7cda826f3c2ccc88f3359e9e83b947d6449d9c9c6931fbf30fa8524582835"
+      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.1/supergateway-darwin-arm64.tar.gz"
+      sha256 "e4681b3696c7a233b6b7d9c7f46b27772b58c2477a6f3eb3c13526b9d921234d"
     end
 
     on_intel do
       # Node cannot build a standalone executable for Intel Macs, so they get
       # the npm package on Homebrew's Node.
-      url "https://registry.npmjs.org/supergateway/-/supergateway-4.3.0.tgz"
-      sha256 "604394abb0696c7e8247d7c7d6f25c29529dfc4192400efd7789ad803511cfa1"
+      url "https://registry.npmjs.org/supergateway/-/supergateway-4.3.1.tgz"
+      sha256 "6360c19a38cb2e831776ff10238c54dd5ff772b96dbca3c8cc567b6260de0010"
       depends_on "node"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.0/supergateway-linux-arm64.tar.gz"
-      sha256 "0fd7a1f4f1d4ef6c1b1a6f1cdb12c6f2601fb9da6d9660a1c64094b9550f368a"
+      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.1/supergateway-linux-arm64.tar.gz"
+      sha256 "55a779c9c050b8f5da6cae62f01de5e5e6a2228a9f5a633d5b97f04e09af5a21"
     end
 
     on_intel do
-      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.0/supergateway-linux-x64.tar.gz"
-      sha256 "b6d74e1e2c286b12b843e7d58d9bee54d90cb7173bbad4fc31c68324d5d8a32c"
+      url "https://github.com/supercorp-ai/supergateway/releases/download/v4.3.1/supergateway-linux-x64.tar.gz"
+      sha256 "96a7820652a66f7223cede076047f8474c41e602b53acf12c7e186dea0f13931"
     end
   end
 
