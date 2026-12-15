@@ -12,11 +12,15 @@ class Supergateway < Formula
     end
 
     on_intel do
-      # Node cannot build a standalone executable for Intel Macs, so they get
-      # the npm package on Homebrew's Node.
+      # No standalone executable for Intel Macs: the npm package, on Node's
+      # own build for them. Homebrew's Node would be compiled from source.
       url "https://registry.npmjs.org/supergateway/-/supergateway-4.5.0.tgz"
       sha256 "3f9341d3e3652b3cfbe47123e7b54cc87bdf16d7a9889fc7eac7c1e160dff821"
-      depends_on "node"
+
+      resource "node" do
+        url "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz"
+        sha256 "584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272"
+      end
     end
   end
 
@@ -34,8 +38,18 @@ class Supergateway < Formula
 
   def install
     if OS.mac? && Hardware::CPU.intel?
-      system "npm", "install", *std_npm_args
-      bin.install_symlink libexec.glob("bin/*")
+      node = libexec/"node"
+      resource("node").stage(node)
+      ENV.prepend_path "PATH", node/"bin"
+      system node/"bin/npm", "pack", "--ignore-scripts"
+      system node/"bin/npm", "install", "--global", "--ignore-scripts",
+             "--prefix=#{libexec}", "--cache=#{HOMEBREW_CACHE}/npm_cache",
+             "supergateway-#{version}.tgz"
+      (bin/"supergateway").write <<~SH
+        #!/bin/bash
+        exec "#{node}/bin/node" "#{libexec}/lib/node_modules/supergateway/dist/index.js" "$@"
+      SH
+      chmod 0755, bin/"supergateway"
     else
       bin.install "supergateway"
     end
