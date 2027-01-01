@@ -6,25 +6,25 @@ class Superci < Formula
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@superci/cli-darwin-arm64/-/cli-darwin-arm64-0.33.1.tgz"
-      sha256 "7c0be4a05ae3f5c23fbedc854c7554f64b2949850211eb48d35bb76226ef96ec"
+      url "https://registry.npmjs.org/@superci/cli-darwin-arm64/-/cli-darwin-arm64-0.34.0.tgz"
+      sha256 "ec4771cf757a24f97a112e27279b81b8db811039bf9c7930202a3e143dfabca1"
     end
 
     on_intel do
-      url "https://registry.npmjs.org/@superci/cli-darwin-x64/-/cli-darwin-x64-0.33.1.tgz"
-      sha256 "b0e81510cd44aab89b9655cf5b2d0b83674a2874dcbf0e68da7fdcb0f9bf44ab"
+      url "https://registry.npmjs.org/@superci/cli-darwin-x64/-/cli-darwin-x64-0.34.0.tgz"
+      sha256 "f00a929805330341e769e79fa3940e85fd7cd088e99bc6195f4d58b948fe6e87"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@superci/cli-linux-arm64/-/cli-linux-arm64-0.33.1.tgz"
-      sha256 "3cc55a0b3f0d7265ef06412b551954cefd30f03ae40355ae91db1478201e1e81"
+      url "https://registry.npmjs.org/@superci/cli-linux-arm64/-/cli-linux-arm64-0.34.0.tgz"
+      sha256 "4337da662cd771f0b87aea4defd7a8fc5bc03a2b6d86b6f3c2a17d824fbd5ec1"
     end
 
     on_intel do
-      url "https://registry.npmjs.org/@superci/cli-linux-x64/-/cli-linux-x64-0.33.1.tgz"
-      sha256 "4d3db3937bcfbbabb3da3f2ce7dce58ca65470b4a7929f381828fcb9d9645f77"
+      url "https://registry.npmjs.org/@superci/cli-linux-x64/-/cli-linux-x64-0.34.0.tgz"
+      sha256 "077806de5deac21f99fda8ab445b5ba0b02aad9ab3d9efa7ae7d224c452a34f1"
     end
   end
 
