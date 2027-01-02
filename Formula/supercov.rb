@@ -2,30 +2,30 @@
 class Supercov < Formula
   desc "Coverage, security and code quality for coding agents"
   homepage "https://supercov.com"
-  version "5.4.3"
+  version "5.4.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.3/supercov-cli-darwin-arm64-5.4.3.tgz"
-      sha256 "fafd332a4ddcf83a02771f5aaa9a64da64b6ae7b91ee98f081f83dc498103a47"
+      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.4/supercov-cli-darwin-arm64-5.4.4.tgz"
+      sha256 "0d42a33c8b81a99ab63f61264e0505eb32133c8ebcae3060e7bf921cbc845ab4"
     end
 
     on_intel do
-      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.3/supercov-cli-darwin-x64-5.4.3.tgz"
-      sha256 "83e5d31f6b7e0ed2ef73776e241b6a67c1c0063e510ceb891a32d7a6bf559b86"
+      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.4/supercov-cli-darwin-x64-5.4.4.tgz"
+      sha256 "3d47a72b788f5ca97ef5afbfc1d2466d66487a82eb9bcbc3a5664cdf3c718d3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.3/supercov-cli-linux-arm64-gnu-5.4.3.tgz"
-      sha256 "a56c1dec788778c5efec21078f87ea7985fee36c1c71a6321514f039ee88cc7e"
+      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.4/supercov-cli-linux-arm64-gnu-5.4.4.tgz"
+      sha256 "22cdb786d175593f1b4695c3e5cfe67bdb22e5ae6b8340b25b601b7c64784288"
     end
 
     on_intel do
-      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.3/supercov-cli-linux-x64-gnu-5.4.3.tgz"
-      sha256 "ea19a084b8a84c09a5f5f39fac2eaa8856fcc88058375d68df9bad9c79590883"
+      url "https://github.com/supercorp-ai/supercov/releases/download/v5.4.4/supercov-cli-linux-x64-gnu-5.4.4.tgz"
+      sha256 "506b11664ec1c786956b94bfbfecd420999b88814b67680d27fac8a793e661d4"
     end
   end
 
